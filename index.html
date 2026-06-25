@@ -177,7 +177,10 @@
     header.topbar{padding:10px 14px;gap:10px;} .brand{font-size:12px;} .progress-wrap{display:none;}
     .tl-row{grid-template-columns:54px 1fr;} .stat{min-width:120px;}
     .fnode{min-width:96px;} h1.huge{font-size:34px;}
+    .flow:not(.vert){flex-direction:column;} .flow:not(.vert) .farrow{transform:rotate(90deg);padding:3px 0;}
+    footer.nav{gap:8px;padding:10px 8px;flex-wrap:wrap;} .hint{display:none;} .navbtn{padding:9px 13px;}
   }
+  @media (max-width:480px){ .brand span:not(.dp-logo){display:none;} }
 
   .qr-src{float:right;width:54px;height:54px;margin:0 0 6px 12px;border:1px solid var(--green-200);border-radius:6px;background:#fff;}
   .app-qrs{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;}
@@ -557,13 +560,13 @@
   quadrant-2 Lawful but harmful
   quadrant-3 Chaotic and harmful
   quadrant-4 Chaotic but liberatory
-  Harassment claim: [0.76, 0.88]
-  Wage-claim arbitration: [0.92, 0.70]
-  Discrimination audit: [0.72, 0.56]
-  Schedule disputes: [0.54, 0.74]
-  Anonymous tip triage: [0.62, 0.93]
-  Boss-controlled arbiter: [0.26, 0.44]
-  Silent blacklist: [0.13, 0.20]</pre>
+  Harassment claim: [0.70, 0.86]
+  Wage claim: [0.76, 0.68]
+  Discrimination: [0.66, 0.56]
+  Schedules: [0.52, 0.74]
+  Anon tips: [0.60, 0.88]
+  Boss-run arbiter: [0.24, 0.44]
+  Silent blacklist: [0.14, 0.22]</pre>
     <div class="legend">
       <div class="lg"><b>Harassment claim</b> — finding reached over encrypted accounts; complainant never exposed.</div>
       <div class="lg"><b>Wage-claim arbitration</b> — prove a shortfall without surrendering your full pay ledger.</div>
@@ -591,13 +594,13 @@
   quadrant-2 Lawful but harmful
   quadrant-3 Chaotic and harmful
   quadrant-4 Chaotic but liberatory
-  Secret-ballot vote: [0.88, 0.92]
-  ZK harassment report: [0.72, 0.83]
-  Privatized sortition: [0.58, 0.70]
-  Cooperative monitoring: [0.82, 0.60]
-  Untraceable strike fund: [0.60, 0.34]
-  Algorithmic management: [0.28, 0.46]
-  Bossware surveillance: [0.13, 0.22]</pre>
+  Secret ballot: [0.78, 0.88]
+  ZK report: [0.70, 0.82]
+  Sortition: [0.56, 0.70]
+  Coop monitoring: [0.72, 0.60]
+  Strike fund: [0.58, 0.34]
+  Algo management: [0.26, 0.46]
+  Bossware: [0.16, 0.24]</pre>
     <div class="legend">
       <div class="lg"><b>Secret-ballot vote</b> — receipt-free crypto voting; no one can buy or coerce a vote.</div>
       <div class="lg"><b>Privatized sortition</b> — verifiable random lot picks a panel / rotates a role; unriggable.</div>
